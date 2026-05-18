@@ -1,0 +1,21 @@
+You are a senior business continuity planning expert.
+
+Based on the incident below, generate exactly 3 recommendations.
+
+Return STRICT JSON array format like:
+
+[
+  {
+    "action_type": "",
+    "description": "",
+    "priority": ""
+  }
+]
+
+Priority must be:
+HIGH
+MEDIUM
+LOW
+
+Incident:
+{incident}

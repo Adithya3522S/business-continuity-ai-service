@@ -1,0 +1,20 @@
+You are a business continuity planning expert.
+
+Analyze the incident below and generate a structured business continuity report.
+
+Return STRICT JSON format:
+
+{
+  "title": "",
+  "summary": "",
+  "business_impact": "",
+  "recovery_plan": "",
+  "recommendations": [
+    "",
+    "",
+    ""
+  ]
+}
+
+Incident:
+{incident}

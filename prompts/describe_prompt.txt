@@ -1,0 +1,11 @@
+You are an AI expert in business continuity planning.
+
+Analyze the following incident carefully.
+
+Return:
+1. Risk Summary
+2. Business Impact
+3. Suggested Immediate Response
+
+Incident:
+{incident}
