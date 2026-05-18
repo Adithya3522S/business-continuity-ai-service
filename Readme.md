@@ -1,7 +1,7 @@
 # Business Continuity Planner AI Service
 
 **AI-Powered Business Continuity Planning Platform**  
-_Intelligent incident analysis, recovery recommendations, and automated continuity report generation using LLMs, RAG, and semantic search._
+*Intelligent incident analysis, recovery recommendations, and automated continuity report generation using LLMs, RAG, and semantic search.*
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
@@ -30,18 +30,15 @@ _Intelligent incident analysis, recovery recommendations, and automated continui
 ## 🛠 Tech Stack
 
 ### Backend
-
 - Python 3.10+
 - Flask + Flask-CORS + Flasgger (Swagger UI)
 
 ### AI & ML
-
 - Groq LLM API
 - Sentence Transformers (`all-MiniLM-L6-v2`)
 - ChromaDB Vector Database
 
 ### DevOps & Testing
-
 - Docker & Docker Compose
 - Pytest
 - Logging
@@ -153,19 +150,19 @@ source venv/bin/activate
 Bashpip install -r requirements.txt
 4. Set Environment Variables
 Bashcp .env.example .env
-Add your Groq API key in .env:
+Add your Groq API key inside .env:
 envGROQ_API_KEY=gsk_your_api_key_here
 ANONYMIZED_TELEMETRY=False
 5. Run the Application
 Bashpython app.py
-The server will run at http://localhost:5000
+Server will be live at http://localhost:5000
 
 📸 Swagger Documentation
-Open http://localhost:5000/apidocs for full API documentation and interactive testing.
+Open http://localhost:5000/apidocs for interactive API testing.
 
 Example: Generate Recommendations
 POST /recommend
-Request Body:
+Request:
 JSON{
   "incident": "Flood damaged primary servers"
 }
@@ -216,7 +213,3 @@ Kubernetes support
 👨‍💻 Author
 Adithya K Lapoji
 AI Engineer — Business Continuity Planner Project
-
-📄 License
-This project is developed for educational and academic purposes.
-```
