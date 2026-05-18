@@ -1,7 +1,7 @@
 # Business Continuity Planner AI Service
 
 **AI-Powered Business Continuity Planning Platform**  
-*Intelligent incident analysis, recovery recommendations, and automated continuity report generation using LLMs, RAG, and semantic search.*
+_Intelligent incident analysis, recovery recommendations, and automated continuity report generation using LLMs, RAG, and semantic search._
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
@@ -30,20 +30,24 @@
 ## 🛠 Tech Stack
 
 ### Backend
+
 - Python 3.10+
 - Flask + Flask-CORS + Flasgger (Swagger UI)
 
 ### AI & ML
+
 - Groq LLM API
 - Sentence Transformers (`all-MiniLM-L6-v2`)
 - ChromaDB Vector Database
 
 ### DevOps & Testing
+
 - Docker & Docker Compose
 - Pytest
 - Logging
 
-````
+---
+
 ## 🧠 AI Architecture
 
 ```mermaid
@@ -54,8 +58,7 @@ flowchart TD
     D --> E[Context Injection into Prompt]
     E --> F[Groq LLM Processing]
     F --> G[AI Recommendations & Reports]
-````
-
+```
 📁 Project Structure
 textbusiness-continuity-ai-service/
 │
