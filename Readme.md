@@ -129,7 +129,7 @@ http://localhost:5000/apidocs
 ### 1. Clone Repository
 
 ```bash
-git clone <https://github.com/Adithya3522S/business-continuity-ai-service>
+git clone https://github.com/Adithya3522S/business-continuity-ai-service
 cd business-continuity-ai-service
 ```
 
