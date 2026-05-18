@@ -59,8 +59,12 @@ flowchart TD
     E --> F[Groq LLM Processing]
     F --> G[AI Recommendations & Reports]
 ```
-📁 Project Structure
-textbusiness-continuity-ai-service/
+---
+
+## 📁 Project Structure
+
+```text
+business-continuity-ai-service/
 │
 ├── app.py
 ├── requirements.txt
@@ -98,47 +102,123 @@ textbusiness-continuity-ai-service/
 ├── logs/
 ├── chroma_data/
 └── README.md
+```
 
-🔌 API Endpoints
-MethodEndpointDescriptionGET/healthHealth checkPOST/describeAnalyze and describe the incidentPOST/recommendGenerate recovery recommendationsPOST/generate-reportGenerate full business continuity reportPOST/memory/searchSearch similar historical incidents
-Interactive Swagger UI: http://localhost:5000/apidocs
+---
 
-🚀 Quick Start
-1. Clone the Repository
-Bashgit clone <your-repository-url>
+## 🔌 API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/health` | Health check |
+| POST | `/describe` | Analyze and describe incident |
+| POST | `/recommend` | Generate recovery recommendations |
+| POST | `/generate-report` | Generate continuity report |
+| POST | `/memory/search` | Search similar incidents |
+
+Interactive Swagger UI:
+
+```text
+http://localhost:5000/apidocs
+```
+
+---
+
+## 🚀 Quick Start
+
+### 1. Clone Repository
+
+```bash
+git clone <your-repository-url>
 cd business-continuity-ai-service
-2. Create Virtual Environment
-Windows
-Bashpython -m venv venv
+```
+
+---
+
+### 2. Create Virtual Environment
+
+#### Windows
+
+```bash
+python -m venv venv
 venv\Scripts\activate
-Linux / macOS
-Bashpython3 -m venv venv
+```
+
+#### Linux / macOS
+
+```bash
+python3 -m venv venv
 source venv/bin/activate
-3. Install Dependencies
-Bashpip install -r requirements.txt
-4. Set Environment Variables
-Bashcp .env.example .env
-Add your Groq API key inside .env:
-envGROQ_API_KEY=gsk_your_api_key_here
+```
+
+---
+
+### 3. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+### 4. Configure Environment Variables
+
+Create `.env` file:
+
+```env
+GROQ_API_KEY=gsk_your_api_key_here
 ANONYMIZED_TELEMETRY=False
-5. Run the Application
-Bashpython app.py
-Server will be live at http://localhost:5000
+```
 
-📸 Swagger Documentation
-Open http://localhost:5000/apidocs for interactive API testing.
+---
 
-Example: Generate Recommendations
-POST /recommend
-Request:
-JSON{
+### 5. Run Application
+
+```bash
+python app.py
+```
+
+Application runs at:
+
+```text
+http://localhost:5000
+```
+
+---
+
+## 📸 Swagger Documentation
+
+Open:
+
+```text
+http://localhost:5000/apidocs
+```
+
+for interactive API testing.
+
+---
+
+## 📌 Example API Request
+
+### POST `/recommend`
+
+#### Request
+
+```json
+{
   "incident": "Flood damaged primary servers"
 }
-Response:
-JSON{
+```
+
+#### Response
+
+```json
+{
   "generated_at": "2026-05-18T15:52:24.048010",
   "current_incident": "Flood damaged primary servers",
-  "similar_incidents": ["Flood caused server room outage"],
+  "similar_incidents": [
+    "Flood caused server room outage"
+  ],
   "recommendations": [
     {
       "action_type": "Relocation of Server Room",
@@ -147,37 +227,71 @@ JSON{
     }
   ]
 }
+```
 
-🧪 Running Tests
-Bashpytest
+---
 
-🐳 Docker Support
-Build:
-Bashdocker build -t bc-ai-service .
-Run:
-Bashdocker run -p 5000:5000 --env-file .env bc-ai-service
+## 🧪 Running Tests
 
-🔐 Security Features
+```bash
+pytest
+```
 
-Input sanitization
-Prompt injection protection
-Rate limiting
-Structured JSON validation
+Expected result:
 
+```text
+5 passed
+```
 
-📊 Logging
-Application logs are stored in logs/app.log
+---
 
-🔮 Future Enhancements
+## 🐳 Docker Support
 
-Redis caching
-LangChain integration
-Authentication system
-Real-time dashboard
-CI/CD pipeline
-Kubernetes support
+### Build Docker Image
 
+```bash
+docker build -t bc-ai-service .
+```
 
-👨‍💻 Author
-Adithya K Lapoji
+### Run Docker Container
+
+```bash
+docker run -p 5000:5000 --env-file .env bc-ai-service
+```
+
+---
+
+## 🔐 Security Features
+
+- Input sanitization
+- Prompt injection protection
+- Rate limiting
+- Structured JSON validation
+
+---
+
+## 📊 Logging
+
+Application logs are stored in:
+
+```text
+logs/app.log
+```
+
+---
+
+## 🔮 Future Enhancements
+
+- Redis caching
+- LangChain integration
+- Authentication system
+- Real-time monitoring dashboard
+- CI/CD pipeline
+- Kubernetes deployment
+
+---
+
+## 👨‍💻 Author
+
+**Adithya K Lapoji**  
 AI Engineer — Business Continuity Planner Project
