@@ -43,8 +43,7 @@
 - Pytest
 - Logging
 
----
-
+````markdown
 ## 🧠 AI Architecture
 
 ```mermaid
@@ -97,41 +96,6 @@ textbusiness-continuity-ai-service/
 └── README.md
 
 🔌 API Endpoints
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 MethodEndpointDescriptionGET/healthHealth checkPOST/describeAnalyze and describe the incidentPOST/recommendGenerate recovery recommendationsPOST/generate-reportGenerate full business continuity reportPOST/memory/searchSearch similar historical incidents
 Interactive Swagger UI: http://localhost:5000/apidocs
 
