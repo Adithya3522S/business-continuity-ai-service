@@ -43,7 +43,7 @@
 - Pytest
 - Logging
 
-````markdown
+````
 ## 🧠 AI Architecture
 
 ```mermaid
@@ -54,6 +54,7 @@ flowchart TD
     D --> E[Context Injection into Prompt]
     E --> F[Groq LLM Processing]
     F --> G[AI Recommendations & Reports]
+````
 
 📁 Project Structure
 textbusiness-continuity-ai-service/
